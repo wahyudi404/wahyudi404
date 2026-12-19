@@ -35,4 +35,6 @@ attendance, and payroll in one place.
 
 <p><strong>📫 Find me</strong></p>
 
+- GitHub: [@wahyudi404](https://github.com/wahyudi404)
 - Facebook: [@wahyudi404](https://www.facebook.com/wahyudi404)
+- Instagram / Threads: [@wahyudi_com](https://www.instagram.com/wahyudi_com)
