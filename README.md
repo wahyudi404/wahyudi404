@@ -1,4 +1,4 @@
-<p><font size="6"><b>Hi, I'm Wahyudi 👋</b></font></p>
+<p><font size="20"><b>Hi, I'm Wahyudi 👋</b></font></p>
 
 Web developer from Indonesia. I build web applications that help
 small teams and small businesses run their daily work.
