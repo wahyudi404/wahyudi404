@@ -1,27 +1,21 @@
 # Hi, I'm Wahyudi 👋
 
-Web developer from Indonesia building real web applications —
-dashboards, point-of-sale systems, and fullstack apps for small teams
-and small businesses.
+Web developer from Indonesia. I build web applications that help
+small teams and small businesses run their daily work.
 
 ## 🚀 Featured projects
 
 ### [TaskFlow](https://github.com/wxyz47/taskflow)
 
-Project management app for small teams. Workspaces with
-Owner/Admin/Member roles, projects and tasks, a drag-and-drop Kanban
-board, search and filters, and a statistics dashboard. Data is strictly
-isolated per workspace, so one team can never see another team's work.
+A project management app for small teams to organize their work
+and track progress together.
 
 `Next.js` · `TypeScript` · `Tailwind CSS` · `PostgreSQL` · `Prisma` · `Docker`
 
 ### [Kasirin](https://github.com/wxyz47/kasirin)
 
-Point-of-sale web app for small shops. Fast checkout with split
-payments, product and stock management, transaction history with
-stock-restoring cancellations, sales reports with CSV export, and
-separate admin and cashier accounts — cashiers only ever see their own
-transactions.
+A point-of-sale app for small shops to handle sales, stock, and
+store reports in one place.
 
 `Laravel` · `React` · `Inertia` · `Tailwind CSS` · `SQLite`
 
