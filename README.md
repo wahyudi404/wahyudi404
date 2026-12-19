@@ -19,6 +19,13 @@ store reports in one place.
 
 `Laravel` · `React` · `Inertia` · `Tailwind CSS` · `SQLite`
 
+<p><strong><a href="https://github.com/wxyz47/staffia">Staffia</a></strong></p>
+
+A human resource app for companies to manage employees,
+attendance, and payroll in one place.
+
+`Laravel` · `React` · `Inertia` · `Tailwind CSS` · `SQLite`
+
 <p><strong>🛠️ What I work with</strong></p>
 
 - **Frontend:** TypeScript, React / Next.js, Tailwind CSS
