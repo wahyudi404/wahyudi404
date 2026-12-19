@@ -29,4 +29,4 @@ store reports in one place.
 ## 📫 Find me
 
 - X / Twitter: [@0xWJzard](https://x.com/0xWJzard)
-- Threads: [@wahyudi_com](https://www.threads.net/@wahyudi_com)
+- Instagram / Threads: [@wahyudi_com](https://www.instagram.com/wahyudi_com)
