@@ -5,21 +5,21 @@ teams and businesses run their daily work.
 
 <p><strong>🚀 Featured projects</strong></p>
 
-<p><strong><a href="https://github.com/wxyz47/taskflow">TaskFlow</a></strong></p>
+<p><strong><a href="https://github.com/wahyudi404/taskflow">TaskFlow</a></strong></p>
 
 A project management app for teams to organize their work
 and track progress together.
 
 `Next.js` · `TypeScript` · `Tailwind CSS` · `PostgreSQL` · `Prisma` · `Docker`
 
-<p><strong><a href="https://github.com/wxyz47/kasirin">Kasirin</a></strong></p>
+<p><strong><a href="https://github.com/wahyudi404/kasirin">Kasirin</a></strong></p>
 
 A point-of-sale app for shops to handle sales, stock, and
 store reports in one place.
 
 `Laravel` · `React` · `Inertia` · `Tailwind CSS` · `SQLite`
 
-<p><strong><a href="https://github.com/wxyz47/staffia">Staffia</a></strong></p>
+<p><strong><a href="https://github.com/wahyudi404/staffia">Staffia</a></strong></p>
 
 A human resource app for companies to manage employees,
 attendance, and payroll in one place.
