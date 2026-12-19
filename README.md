@@ -35,5 +35,4 @@ attendance, and payroll in one place.
 
 <p><strong>📫 Find me</strong></p>
 
-- X / Twitter: [@0xWJzard](https://x.com/0xWJzard)
-- Instagram / Threads: [@wahyudi_com](https://www.instagram.com/wahyudi_com)
+- Facebook: [@wahyudi404](https://www.facebook.com/wahyudi404)
