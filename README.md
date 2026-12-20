@@ -26,6 +26,13 @@ attendance, and payroll in one place.
 
 `Laravel` · `React` · `Inertia` · `Tailwind CSS` · `SQLite`
 
+<p><strong><a href="https://github.com/wahyudi404/reservaku">Reservaku</a></strong></p>
+
+An online booking app for service businesses to manage
+appointments, staff schedules, and customers in one place.
+
+`Next.js` · `TypeScript` · `Tailwind CSS` · `PostgreSQL` · `Prisma`
+
 <p><strong>🛠️ What I work with</strong></p>
 
 - **Frontend:** TypeScript, React / Next.js, Tailwind CSS
