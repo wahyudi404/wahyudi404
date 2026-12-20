@@ -33,6 +33,13 @@ appointments, staff schedules, and customers in one place.
 
 `Next.js` · `TypeScript` · `Tailwind CSS` · `PostgreSQL` · `Prisma`
 
+<p><strong><a href="https://github.com/wahyudi404/tablego">TableGo</a></strong></p>
+
+A QR menu ordering app for restaurants where guests order
+from their table and pay at the cashier.
+
+`Laravel` · `React` · `Inertia` · `Tailwind CSS` · `SQLite`
+
 <p><strong>🛠️ What I work with</strong></p>
 
 - **Frontend:** TypeScript, React / Next.js, Tailwind CSS
